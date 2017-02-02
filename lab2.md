@@ -13,6 +13,12 @@
 **Register: Should have a form to take basic information from the user.**
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/Registrationpage.PNG)
 
+once you enter details in registration page . Details are saved in local storage and page is redirected to login details 
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/registerdetails.PNG)
+
+
+
 **Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places.Locationshould autocompletefeaturefor input.**
 
 **Auto complete : used google API **
