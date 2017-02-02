@@ -1,7 +1,9 @@
 **lab2** :
 
 **Wireframes**: A website wire frame, also known as a page schematic or screen blueprint, is a visual guide that represents the skeletal framework of a website.
+**login page** : 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/wireframe1.PNG)
+**registration page** : 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/wireframe2.PNG)
 
 **Login: Create 2 buttons login, register. On clicking register button, page needs to transition to register page. On clicking login, it navigates to home page**
