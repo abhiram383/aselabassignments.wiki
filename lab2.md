@@ -17,6 +17,8 @@ once you enter details in registration page . Details are saved in local storage
 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/registerdetails.PNG)
 
+**once you enter login details . you are directed to home page** : 
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/login%20details.PNG)
 
 
 **Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places.Locationshould autocompletefeaturefor input.**
