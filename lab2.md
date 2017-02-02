@@ -1,0 +1,34 @@
+**lab2** :
+
+**Wireframes**: A website wire frame, also known as a page schematic or screen blueprint, is a visual guide that represents the skeletal framework of a website.
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/wireframe1.PNG)
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/wireframe2.PNG)
+
+**Login: Create 2 buttons login, register. On clicking register button, page needs to transition to register page. On clicking login, it navigates to home page**
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/Loginpage.PNG)
+
+**Register: Should have a form to take basic information from the user.**
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/Registrationpage.PNG)
+
+Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places.Locationshould autocompletefeaturefor input.]
+
+**Auto complete : used google API **
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/auto%20complete.PNG)
+
+
+**directions** : 
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/directions.PNG)
+
+**weather** : 
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/weather.PNG)
+
+**JsLint : Check the quality of your code usingJavaScript Code Quality ToolJSLint http://www.jslint.com/**
+
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/jslint.png)
+
+
