@@ -20,11 +20,11 @@
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/auto%20complete.PNG)
 
 
-**directions** : 
+**directions** :  google API
 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/directions.PNG)
 
-**weather** : 
+**weather** : openweathermap API
 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/weather.PNG)
 
