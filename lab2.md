@@ -33,15 +33,18 @@ once you enter details in registration page . Details are saved in local storage
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/auto%20complete.PNG)
 
 
-**directions** :  google API
+**directions** :  google API reference :
+
+ https://developers.google.com/maps/documentation/javascript/examples/places-autocomplete-directions
 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/directions.PNG)
 
-**weather** : openweathermap API
+**weather** : used openweathermap API to get real time weather details 
 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/weather.PNG)
 
 **JsLint : Check the quality of your code usingJavaScript Code Quality ToolJSLint http://www.jslint.com/**
+ these are screen shots of jslint 
 
 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/jslint.png)
