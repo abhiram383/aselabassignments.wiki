@@ -11,13 +11,16 @@
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/wireframe2.PNG)
 
 **Login: Create 2 buttons login, register. On clicking register button, page needs to transition to register page. On clicking login, it navigates to home page**
+login page screenshot
 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/Loginpage.PNG)
 
+
 **Register: Should have a form to take basic information from the user.**
+registration page screen shot
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/Registrationpage.PNG)
 
-once you enter details in registration page . Details are saved in local storage and page is redirected to login details 
+**once you enter details in registration page . Details are saved in local storage and page is redirected to login details** 
 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab2/Documentation/registerdetails.PNG)
 
