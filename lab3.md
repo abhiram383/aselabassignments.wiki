@@ -13,13 +13,16 @@ This is our login page . user can sign in using facebook oauth which exchanges t
 
 
 
-once user is logged in . He is redirected to home page . which has a search box to search movies .  
+**once user is logged in . He is redirected to home page . which has a search box to search movies .  **
+**Create a Mashup application using at least Two Web Services. One of them should be from the list of knowledge services**
 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/lab3/Documentation/homepage1.png)
 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/lab3/Documentation/homepage2.png)
 
 we used omdbapi movie related API to fetch movie  details and  alchemy api to get sentiment analysis 
+
+**Design a good UI using a wireframe tool**
 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/lab3/Documentation/wireframe.jpg)
 
