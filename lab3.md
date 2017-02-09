@@ -21,3 +21,9 @@ once user is logged in . He is redirected to home page . which has a search box 
 
 we used omdbapi movie related API to fetch movie  details and  alchemy api to get sentiment analysis 
 
+![](https://github.com/abhiram383/aselabassignments/blob/master/lab3/Documentation/wireframe.jpg)
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/lab3/Documentation/registration.PNG)
+
+
+
