@@ -20,7 +20,7 @@ This is our login page . user can sign in using facebook oauth which exchanges t
 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/lab3/Documentation/homepage2.png)
 
-we used omdbapi movie related API to fetch movie  details and  alchemy api to get sentiment analysis 
+**we used omdbapi movie related API to fetch movie  details and  alchemy api to get sentiment analysis of plot** 
 
 **Design a good UI using a wireframe tool**
 
