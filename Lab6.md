@@ -18,11 +18,11 @@ Cardboard viewers include a trigger button which uses a touch simulator. When yo
 
 
 
-SMART WATCH APP : 
-
-![](https://github.com/abhiram383/aselabassignments/blob/master/Lab6/Documentation/reminderapp1.png)
+# SMART WATCH APP : 
 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab6/Documentation/reminderapp2.png)
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab6/Documentation/reminderapp1.png)
 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab6/Documentation/reminderapp3.PNG)
 
