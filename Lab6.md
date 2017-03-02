@@ -24,8 +24,8 @@ SMART WATCH APP :
 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab6/Documentation/reminderapp2.png)
 
-![](https://github.com/abhiram383/aselabassignments/blob/master/Lab6/Documentation/reminderapp3.png)
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab6/Documentation/reminderapp3.PNG)
 
-![](https://github.com/abhiram383/aselabassignments/blob/master/Lab6/Documentation/reminderapp4.png)
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab6/Documentation/reminderapp4.PNG)
 
 
