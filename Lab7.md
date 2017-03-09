@@ -30,3 +30,28 @@ user is displayed with top 5 results of places he can visit . IF he clicks on a 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab7/Documentation/homepage5.PNG)
 
 
+# Mobile application 
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab7/Documentation/s_mobile_loginpage.png)
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab7/Documentation/S_mobile_signup.png)
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab7/Documentation/S_mobile_homepage1.png)
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab7/Documentation/S_mobile_homepage2.png)
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab7/Documentation/S_mobile_homepage3.png)
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab7/Documentation/S_mobile_homepage4.png)
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab7/Documentation/S_mobile_homepage5.png)
+
+![](https://github.com/abhiram383/aselabassignments/blob/master/Lab7/Documentation/S_mobile_homepage6.png)
+
+
+
+
+
+
+
+
