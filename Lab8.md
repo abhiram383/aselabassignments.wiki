@@ -3,6 +3,8 @@
 
 ## $cordovaGeolocation
 
+###  ngCordova is a collection of AngularJS extensions on top of the Cordova API that make it easy to build, test, and deploy Cordova mobile apps with AngularJS
+
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab8/Documentation/geolocation.PNG)
  
 ## Login page 
