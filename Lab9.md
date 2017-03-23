@@ -14,10 +14,10 @@ Data set 1 : Stock exchange detail Data set 2: Stock Quote for the company
 Private rest service is created with two public rest services and used in our application 
 
 2. Use this private web service in your web/mobile/hybrid application
-### home page 
+### Home page 
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab9/Documentation/homepage.PNG)
 
-### stock details mashup
+### Stock Details Mashup
 ![](https://github.com/abhiram383/aselabassignments/blob/master/Lab9/Documentation/homepage2.PNG)
 
 
